@@ -146,7 +146,7 @@ The provided compose file name below matches the original notes. If your compose
 
 ```bash
 docker compose -f ./pwd.yml up -d
-docker logs -f frappe_docker-create-site-1
+docker logs -f frappe_prod-create-site-1
 ```
 
 ---
@@ -154,7 +154,7 @@ docker logs -f frappe_docker-create-site-1
 ## 8) Restarting Services
 
 ```bash
-docker restart frappe_docker-backend-1 frappe_docker-frontend-1
+docker restart frappe_prod-backend-1 frappe_prod-frontend-1
 ```
 ---
 After couple minutes it will be live on port 8000
